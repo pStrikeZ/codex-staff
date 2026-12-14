@@ -14,6 +14,8 @@
 
 [English](README.md) · [项目仓库](https://github.com/pStrikeZ/codex-staff)
 
+> **已归档。** 维护者不再使用 Codex CLI，本项目已归档，不再更新。
+
 在 Claude Code、Pi 或 OpenCode 中把任务交给 **Codex CLI**。参照 [agy-staff](https://github.com/keli-wen/agy-staff) 实现，保留角色技能、持久化后台作业、进度快照、取消、会话续接及重启，执行层改为 Codex JSONL 协议。只使用 Node.js 标准库，无 npm 第三方依赖。
 
 <p align="center">

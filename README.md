@@ -14,6 +14,8 @@
 
 [简体中文](README.zh-CN.md) · [Repository](https://github.com/pStrikeZ/codex-staff)
 
+> **Archived.** The maintainer no longer uses Codex CLI, so this project is archived and will not receive further updates.
+
 Delegate work to **Codex CLI** from Claude Code, Pi or OpenCode. Adapted from [agy-staff](https://github.com/keli-wen/agy-staff), with a Codex JSONL execution adapter, persistent jobs, progress snapshots, cancellation and thread continuation. Node.js standard library only; no npm dependencies.
 
 <p align="center">
